@@ -1,0 +1,12 @@
+{
+  "minimaal": "0.1.4",
+  "nieuwste": "0.1.4",
+  "download": "https://github.com/mvangils08/mvg-marketing-app-downloads/releases/download",
+  "bestanden": {
+    "darwin": {
+      "adres": "https://github.com/mvangils08/mvg-marketing-app-downloads/releases/download/v0.1.4/MVG-Marketing-0.1.4-universal.dmg",
+      "sha256": "d3f3e61f3969bf9331aaf6000a503427caa50f62fd547ffd7444f57930ebda82",
+      "grootte": 230822907
+    }
+  }
+}
